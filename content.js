@@ -86,7 +86,7 @@ window.PORTFOLIO = {
         "Answer to the research question",
         "Limitations of evidence",
         "Limitations: samples and contexts",
-        "Meanings and importance of findings",
+        "Meaning and importance of findings",
         "Recommendations for applications",
         "Recommendations for further research",
         "References, part 1",
