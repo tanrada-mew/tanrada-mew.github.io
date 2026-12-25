@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en" data-locked>
+<head>
+<meta charset="utf-8">
+<title>Tanrada Lertlaksanaporn</title>
+<meta name="description" content="Newsletters, posters, digital art, translations, publications and coursework slides by Tanrada Lertlaksanaporn.">
+<link rel="canonical" href="https://tanrada-mew.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tanrada-mew.github.io/">
+<meta property="og:title" content="Tanrada Lertlaksanaporn">
+<meta property="og:description" content="Newsletters, posters, digital art, translations, publications and coursework slides by Tanrada Lertlaksanaporn.">
+<meta property="og:image" content="https://tanrada-mew.github.io/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 31V16a12 12 0 0 1 24 0v15z' fill='%23e0daf2' stroke='%235a3f22' stroke-width='2'/%3E%3Cpath d='M10 14h12M16 14v12' stroke='%235a3f22' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+/* Lora, the brown and the thin gold lines come from the CV. The lilac, rose and sky-blue bands come from the skies in the paintings. No yellow backgrounds. */
+@font-face{font-family:Lora;src:url(fonts/lora.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Lora;src:url(fonts/lora-ext.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:Lora;src:url(fonts/lora-italic.woff2) format("woff2");font-style:italic;font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Trirong;src:url(fonts/trirong-thai.woff2) format("woff2");font-weight:300;font-display:swap;unicode-range:U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC}
+:root{color-scheme:light;
+  --ivory:#fcf9f5;--lilac:#e0daf2;--rose:#f7e0de;--sky:#dbe5f4;--bark:#3f2a1c;
+  --ink:#33261a;--brown:#5a3f22;--old:#76531f;--gold:#c09a5b;
+  --gutter:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:58px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font:400 17px/1.62 Lora,Trirong,Georgia,"Noto Serif Thai",serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+h1,h2,h3{font-weight:400;color:var(--brown);line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.6vw,3.25rem);letter-spacing:-.012em}
+h3{font-size:clamp(1.35rem,2.2vw,1.7rem);line-height:1.2}
+a{color:inherit;text-decoration-color:var(--gold);text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:2px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2.5px solid var(--brown);outline-offset:4px;border-radius:2px}
+img{display:block;max-width:100%;height:auto}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding:clamp(52px,7.5vw,104px) var(--gutter)}
+.lilac{background:var(--lilac)}.rose{background:var(--rose)}.sky{background:var(--sky)}
+.head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:14px clamp(24px,5vw,72px);align-items:baseline;margin-bottom:clamp(28px,4vw,52px)}
+.head p{max-width:58ch}
+.small{font-size:.94rem}
+.old{color:var(--old);font-style:italic}
+@media(max-width:780px){.head{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* section links */
+nav{position:sticky;top:0;z-index:5;background:var(--ivory);border-bottom:1px solid var(--gold)}
+nav ul{display:flex;gap:clamp(16px,2.4vw,34px);overflow-x:auto;scrollbar-width:none;padding-inline:max(var(--gutter),(100vw - 1240px)/2)}
+nav ul::-webkit-scrollbar{display:none}
+nav li{flex:none}
+nav a{display:block;padding:13px 0 11px;text-decoration:none;white-space:nowrap;font-size:.98rem;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--gold)}
+nav a[aria-current]{border-color:var(--brown);color:var(--brown)}
+
+/* first screen */
+.hero{padding:clamp(24px,3.4vw,46px) var(--gutter) 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:end}
+.who{container-type:inline-size;align-self:center;padding-bottom:clamp(20px,4vw,56px)}
+h1{font-size:clamp(2.4rem,13.3cqi,6.1rem);line-height:1.01;letter-spacing:-.018em}
+.who p{font-size:clamp(1.06rem,1.5vw,1.24rem);line-height:1.6;max-width:37em;margin-top:clamp(20px,2.6vw,34px)}
+.who p+p{margin-top:16px}
+.arch{padding:12px 12px 0;border:1.5px solid var(--gold);border-bottom:0;border-radius:999px 999px 0 0;max-width:500px;justify-self:end;width:100%}
+.arch img{width:100%;border-radius:999px 999px 0 0}
+@media(max-width:600px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:8px}
+  .arch{max-width:360px;justify-self:center}
+}
+
+/* rows of pages and slides that move sideways */
+.set+.set{margin-top:clamp(44px,6vw,80px)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:18px;margin-bottom:18px}
+.bar p{margin-top:6px;max-width:62ch}
+.move{display:flex;gap:10px}
+.round{width:44px;height:44px;border:1.5px solid var(--brown);border-radius:50%;display:grid;place-items:center;color:var(--brown);transition:background .15s,color .15s}
+.round:hover{background:var(--brown);color:var(--ivory)}
+.round[disabled]{opacity:.32;pointer-events:none}
+.round svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.strip{display:flex;gap:clamp(14px,1.8vw,24px);overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(var(--gutter)*-1);padding:6px var(--gutter) 20px;scroll-padding-inline:var(--gutter);scrollbar-width:thin;scrollbar-color:var(--brown) transparent}
+.strip li{flex:none;scroll-snap-align:start}
+.pages li{width:clamp(236px,25vw,322px)}
+.shows li{width:min(86vw,800px)}
+.open{display:block;width:100%;cursor:zoom-in}
+/* the works are for viewing only: no saving, dragging, long-press menu or printing */
+.open,.arch,dialog,.pair blockquote{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.open canvas,.arch img,.stage canvas{pointer-events:none}
+.open canvas{display:block;width:100%}
+@media print{.open canvas,dialog{visibility:hidden!important}}
+.strip canvas,.posters canvas,.covers canvas{box-shadow:0 1px 2px #3f2a1733,0 10px 26px -10px #3f2a1766;background:#fff}
+.strip span{display:block;margin-top:12px;font-size:.94rem;line-height:1.4;color:var(--brown)}
+.covers{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:28px 22px;margin-top:20px}
+.covers span{display:block;margin-top:10px;color:var(--brown)}
+@media(max-width:600px){.pages li{width:72vw}.shows li{width:88vw}}
+
+/* posters */
+.posters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(24px,3.4vw,48px)}
+figcaption{margin-top:14px;color:var(--brown)}
+
+/* paintings: the watercolour edges fade straight into the page */
+.wall{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(26px,3.4vw,46px) clamp(18px,2.6vw,36px)}
+.wall figure{flex:var(--r) 1 calc(var(--r)*3.2px);max-width:calc(var(--r)*5.4px)}
+.wall .wide{flex-basis:100%;max-width:none}
+.wall figcaption{margin-top:8px;text-align:center;font-style:italic}
+@media(max-width:560px){.wall figure{flex-basis:100%;max-width:none}}
+
+/* translation */
+.pair{display:grid;grid-template-columns:minmax(0,3.2fr) minmax(0,5fr) minmax(0,5fr);gap:14px clamp(20px,3.4vw,48px);padding:clamp(22px,2.8vw,34px) 0;border-top:1px solid var(--gold)}
+.pair:last-child{border-bottom:1px solid var(--gold)}
+.pair blockquote{margin:0;font-size:1.12rem;line-height:1.6}
+.pair [lang=th]{font-family:Trirong,"Noto Serif Thai",Lora,serif;font-weight:300;font-size:1.16rem;line-height:1.78}
+.pair .was{color:#6b4a3a}
+.pair .small{margin-top:8px}
+@media(max-width:860px){.pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pair>div{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline}.pair .small{margin-top:0}}
+@media(max-width:560px){.pair{grid-template-columns:minmax(0,1fr)}}
+
+/* publications */
+.papers li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:4px 20px;padding:22px 0;border-top:1px solid var(--gold)}
+.papers li:last-child{border-bottom:1px solid var(--gold)}
+.papers .year{font-size:1.45rem;line-height:1.3;color:var(--old);font-style:italic}
+.papers a{font-size:1.2rem;line-height:1.42;color:var(--brown)}
+.papers p{margin-top:5px}.nb{white-space:nowrap}
+@media(max-width:560px){.papers li{grid-template-columns:minmax(0,1fr)}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr);gap:clamp(40px,5vw,80px)}
+.about h3{margin-bottom:22px}
+.time{border-left:1.5px solid var(--old);margin-left:6px}
+.time li{position:relative;padding:0 0 24px 28px}
+.time li:last-child{padding-bottom:0}
+.time li::before{content:"";position:absolute;left:-7px;top:9px;width:11px;height:11px;background:var(--old);transform:rotate(45deg)}
+.time b{display:block;font-weight:500;font-size:1.1rem;color:var(--brown);line-height:1.4}
+.scores{display:grid;grid-template-columns:repeat(3,minmax(0,158px));gap:10px;margin-top:40px}
+.scores div{border:1.5px solid var(--old);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column-reverse;justify-content:center;text-align:center}
+.scores dt{color:var(--old);font-size:.92rem}
+.scores dd{font-size:clamp(1.05rem,2vw,1.4rem);color:var(--brown);line-height:1.3}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+footer{background:var(--bark);color:#f3e6e0;padding:clamp(56px,8vw,112px) var(--gutter) 34px}
+footer h2{color:#fcf9f5}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px;margin-top:26px}
+.mail a{font-size:clamp(1.15rem,3.3vw,2.15rem);color:#f7e0de;overflow-wrap:anywhere}
+.copy{border:1.5px solid #d8bdb4;border-radius:22px;padding:9px 20px;min-height:44px;color:#fcf9f5}
+.copy:hover{background:#f7e0de;color:var(--bark)}
+footer :focus-visible{outline-color:#f7e0de}
+footer .small{margin-top:clamp(48px,7vw,92px);padding-top:18px;border-top:1px solid #7a5f50;color:#dccbc3}
+
+/* full-screen viewer */
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:#2b1f1a;color:#fcf9f5}
+dialog::backdrop{background:#2b1f1a}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+dialog.paper{background:var(--ivory);color:var(--brown)}
+.vbar{display:flex;align-items:center;gap:8px;padding:9px 14px 9px 18px}
+.vbar p{flex:1;line-height:1.35}
+.vbar p span{display:block;font-size:.94rem;opacity:.86}
+dialog .round{border-color:currentColor;color:inherit;flex:none}
+dialog .round:hover{background:#fcf9f5;color:#3f2a1c}
+dialog.paper .round:hover{background:var(--brown);color:var(--ivory)}
+dialog :focus-visible{outline-color:currentColor;outline-offset:2px}
+.stage{position:relative;overflow:auto;display:grid;touch-action:pan-x pan-y;overscroll-behavior:contain;outline-offset:-4px!important;scrollbar-width:thin}
+.stage canvas{margin:auto}
+.stage.can{cursor:grab}.stage.drag{cursor:grabbing}
+.side{position:absolute;top:calc(50% + 31px);translate:0 -50%;background:#2b1f1ad9;width:50px;height:50px}
+dialog.paper .side{background:#fcf9f5e6}
+#prev{left:14px}#next{right:14px}
+@media(max-width:700px){
+  dialog[open]{grid-template-rows:auto minmax(0,1fr) auto}
+  .side{position:static;translate:none}
+  .vfoot{display:flex;justify-content:space-between;padding:10px 18px max(12px,env(safe-area-inset-bottom))}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections"><ul>
+  <li><a href="#newsletters">Newsletters</a></li>
+  <li><a href="#posters">Posters</a></li>
+  <li><a href="#art">Digital art</a></li>
+  <li><a href="#translation">Translation</a></li>
+  <li><a href="#publications">Publications</a></li>
+  <li><a href="#slides">Slides</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#contact">Contact</a></li>
+</ul></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="who">
+    <h1>Tanrada Lertlaksanaporn</h1>
+    <p>I am a Research Affairs Assistant at the Faculty of Psychology, Chulalongkorn University. I write and translate research news in English, and I design the monthly newsletters and posters.</p>
+    <p>This site also holds my digital paintings, translation samples, published articles and coursework slides.</p>
+  </div>
+  <figure class="arch"><img src="img/portrait.webp" width="1100" height="1430" alt="Tanrada Lertlaksanaporn in a navy blazer, in front of a painted blue sky with light clouds"></figure>
+</div></header>
+
+<main>
+<section id="newsletters" class="band lilac"><div class="wrap">
+  <div class="head"><h2>Newsletters</h2>
+    <p>Monthly newsletters for Research Affairs at the Faculty of Psychology. I write, translate and design them. Select a page to read it in full size.</p></div>
+  <div id="issues"></div>
+</div></section>
+
+<section id="posters" class="band rose"><div class="wrap">
+  <div class="head"><h2>Posters</h2>
+    <p>Posters that welcome honorary and adjunct professors to the Faculty of Psychology.</p></div>
+  <div id="posterlist" class="posters"></div>
+</div></section>
+
+<section id="art" class="band"><div class="wrap">
+  <div class="head"><h2>Digital art</h2>
+    <p>Paintings of cities, parks, rice fields and quiet moments. Select one, then zoom in to see the detail.</p></div>
+  <div id="wall" class="wall"></div>
+</div></section>
+
+<section id="translation" class="band sky"><div class="wrap">
+  <div class="head"><h2>Translation</h2>
+    <p>I translate between Thai and English, in both directions, and have worked with BBK Translation and Printing Co., Ltd. since February 2025. These are short excerpts from my translation samples.</p></div>
+  <div id="pairs"></div>
+</div></section>
+
+<section id="publications" class="band"><div class="wrap">
+  <div class="head"><h2>Publications</h2>
+    <p>Peer-reviewed articles on gender, race and power in literature. I was also a peer reviewer for the Journal of Studies in the English Language in 2024.</p></div>
+  <ol id="papers" class="papers"></ol>
+</div></section>
+
+<section id="slides" class="band lilac"><div class="wrap">
+  <div class="head"><h2>Slides</h2>
+    <p>Presentations from my coursework. Select a slide to see it in full screen.</p></div>
+  <div id="decks"></div>
+</div></section>
+
+<section id="about" class="band rose"><div class="wrap">
+  <div class="head"><h2>About</h2>
+    <p>I trained in Thai and English at the Faculty of Arts, and I am now studying Counseling Psychology.</p></div>
+  <div class="about">
+    <div><h3>Selected experience</h3>
+      <ol class="time">
+        <li><span class="old">November 2026 to present</span><b>Research Affairs Assistant</b>Faculty of Psychology, Chulalongkorn University</li>
+        <li><span class="old">February 2025 to present</span><b>Translator</b>BBK Translation and Printing Co., Ltd.</li>
+        <li><span class="old">July 2025</span><b>Guest lecturer, CUVIP project</b>Chulalongkorn University</li>
+        <li><span class="old">2022 to 2023</span><b>Part-time English instructor</b>General Education Administration and English Learning Development Center, Silpakorn University</li>
+        <li><span class="old">June 2019 to December 2021</span><b>Academic Officer and Strategy &amp; Planning Analyst</b>International Affairs Division, Ministry of Higher Education, Science, Research and Innovation, Thailand</li>
+      </ol></div>
+    <div><h3>Education</h3>
+      <ol class="time">
+        <li><span class="old">2026 to present</span><b>M.A. in Counseling Psychology</b>Faculty of Psychology, Chulalongkorn University</li>
+        <li><span class="old">2016 to 2018</span><b>M.A. in English</b>Faculty of Arts, Chulalongkorn University<br>GPAX 3.67</li>
+        <li><span class="old">2012 to 2016</span><b>B.A. in Thai, minor in English</b>Faculty of Arts, Chulalongkorn University<br>First-Class Honors, GPAX 3.70</li>
+      </ol>
+      <dl class="scores" aria-label="English test scores">
+        <div><dt>IELTS</dt><dd>8/9</dd></div>
+        <div><dt>CU-TEP</dt><dd>98/120</dd></div>
+        <div><dt>TOEIC</dt><dd>885/990</dd></div>
+      </dl></div>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <div class="mail">
+    <a id="mail" href="mailto:Tanrada.L.Mew@gmail.com">Tanrada.L.Mew@gmail.com</a>
+    <button id="copy" class="copy" type="button">Copy email address</button>
+  </div>
+  <p class="small">© <span id="yr">2026</span> Tanrada Lertlaksanaporn</p>
+</div></footer>
+
+<dialog id="viewer" aria-labelledby="vtitle">
+  <div class="vbar">
+    <p><b id="vtitle" style="font-weight:500"></b><span id="vlabel" aria-live="polite"></span></p>
+    <button id="out" class="round" type="button" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    <button id="in" class="round" type="button" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+    <button id="close" class="round" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div id="stage" class="stage" tabindex="0" aria-label="Picture. Use the arrow keys for the previous and next one, plus and minus to zoom."><canvas id="big" role="img" width="1" height="1"></canvas></div>
+  <div class="vfoot">
+    <button id="prev" class="round side" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button id="next" class="round side" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</dialog>
+
+<script src="content.js"></script>
+<script>
+{
+  const P = window.PORTFOLIO, el = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const em = s => esc(s).replace(/\*(.+?)\*/g, '<em>$1</em>');
+  const A4 = [1800, 2546], WIDE = [1920, 1080];
+  const sets = {};                                   // everything the viewer can open
+
+  const left = '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>', right = '<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>';
+  const small = (key, x) => x.src + (sets[key].one ? '' : '-s');
+  const thumb = (key, i, alt) => { const x = sets[key].items[i];
+    return `<button class="open" type="button" data-set="${esc(key)}" data-i="${i}"><canvas role="img" aria-label="${esc(alt)}" data-pic="${esc(small(key, x))}" width="1" height="1" style="aspect-ratio:${x.size[0]}/${x.size[1]}"></canvas></button>`; };
+
+  // The works can be viewed, not downloaded. On the public site every picture file is locked (name.bin). The page opens it
+  // and paints it, so there is no picture on the page to save. The same function locks and unlocks.
+  const locked = 'locked' in document.documentElement.dataset;
+  const lock = (bytes, name) => { let s = 2166136261; for (const c of name) s = Math.imul(s ^ c.charCodeAt(0), 16777619); s |= 1;
+    const words = new Uint32Array(bytes.buffer, 0, bytes.length >> 2);
+    for (let i = 0; i < words.length; i++) { s ^= s << 13; s ^= s >>> 17; s ^= s << 5; words[i] ^= s; }
+    for (let i = words.length * 4; i < bytes.length; i++) bytes[i] ^= 90; return bytes; };
+  const open = async name => { const im = new Image(); let url = '';
+    if (locked) { const r = await fetch(`img/${name}.bin`); if (!r.ok) throw new Error(name);
+      im.src = url = URL.createObjectURL(new Blob([lock(new Uint8Array(await r.arrayBuffer()), name)], { type: 'image/webp' })); }
+    else im.src = `img/${name}.webp`;
+    try { await im.decode(); } finally { if (url) URL.revokeObjectURL(url); }
+    return im; };
+  const warm = name => { if (locked) fetch(`img/${name}.bin`).catch(() => {}); else new Image().src = `img/${name}.webp`; };
+  const wide = p => p.naturalWidth || p.width, tall = p => p.naturalHeight || p.height;
+  const paint = (canvas, pic, cssWidth) => {         // as sharp as the screen can show, and no larger than the picture
+    const w = Math.max(1, Math.min(wide(pic), Math.round(cssWidth * Math.min(devicePixelRatio || 1, 3)))), h = Math.max(1, Math.round(w * tall(pic) / wide(pic)));
+    canvas.width = w; canvas.height = h; const c = canvas.getContext('2d'); c.imageSmoothingQuality = 'high'; c.drawImage(pic, 0, 0, w, h); };
+
+  const row = (key, kind, heading, note, word) => {
+    const s = sets[key];
+    return `<article class="set"><div class="bar"><div><h3>${esc(heading)}</h3>${note ? `<p>${esc(note)}</p>` : ''}</div>
+      <div class="move"><button class="round" type="button" data-by="-1" aria-label="Back through ${esc(heading)}" disabled>${left}</button><button class="round" type="button" data-by="1" aria-label="Forward through ${esc(heading)}">${right}</button></div></div>
+      <ol class="strip ${kind}">${s.items.map((x, i) => `<li>${thumb(key, i, `${heading}, ${word} ${i + 1}: ${x.label}`)}<span>${i + 1}. ${esc(x.label)}</span></li>`).join('')}</ol></article>`;
+  };
+
+  // newsletters: the newest three show every page, older ones show their cover
+  P.newsletters.forEach(n => sets['n' + n.id] = { title: `${n.title} newsletter`, word: 'Page', read: true,
+    items: n.pages.map((label, i) => ({ src: `newsletters/${n.id}/${i + 1}`, size: n.size || A4, label })) });
+  const older = P.newsletters.slice(3);
+  el('issues').innerHTML = P.newsletters.slice(0, 3).map(n => row('n' + n.id, 'pages', n.title, '', 'page')).join('') +
+    (older.length ? `<article class="set"><h3>Earlier issues</h3><div class="covers">${older.map(n => `<div>${thumb('n' + n.id, 0, `${n.title} newsletter, cover`)}<span>${esc(n.title)}</span></div>`).join('')}</div></article>` : '');
+
+  // posters
+  sets.posters = { title: 'Posters', one: true, items: P.posters.map(p => ({ src: `posters/${p.id}`, size: p.size, label: p.title })) };
+  el('posterlist').innerHTML = P.posters.map((p, i) => `<figure>${thumb('posters', i, p.title)}<figcaption>${esc(p.title)}</figcaption></figure>`).join('');
+
+  // slides
+  P.slides.forEach(d => sets['s' + d.id] = { title: d.title, word: 'Slide', one: true, items: d.slides.map((label, i) => ({ src: `slides/${d.id}/${i + 1}`, size: d.size || WIDE, label })) });
+  el('decks').innerHTML = P.slides.map(d => row('s' + d.id, 'shows', d.title, d.note, 'slide')).join('');
+
+  // paintings
+  sets.art = { title: 'Digital art', paper: true, items: P.art.map(a => ({ src: `art/${a.id}`, size: a.size, label: a.title })) };
+  el('wall').innerHTML = P.art.map((a, i) => `<figure${a.wide ? ' class="wide"' : ''} style="--r:${Math.round(a.size[0] / a.size[1] * 100)}">${thumb('art', i, a.title)}<figcaption>${esc(a.title)}</figcaption></figure>`).join('');
+
+  // translations and publications
+  const tongue = { en: 'English', th: 'Thai' };
+  el('pairs').innerHTML = P.translations.map(t => { const to = t.from === 'en' ? 'th' : 'en';
+    return `<article class="pair"><div><h3>${esc(t.field)}</h3><p class="old">${tongue[t.from]} to ${tongue[to]}</p><p class="small">${em(t.credit)}</p></div>
+      <blockquote class="was" lang="${t.from}">${esc(t.source)}</blockquote><blockquote lang="${to}">${esc(t.target)}</blockquote></article>`; }).join('');
+  el('papers').innerHTML = P.publications.map((p, i, all) => `<li><span class="year">${i && all[i - 1].year === p.year ? '' : p.year}</span><div><a href="${esc(p.url)}" target="_blank" rel="noopener">${em(p.title)}</a><p><em>${esc(p.journal)}</em>, <span class="nb">${esc(p.where)}</span></p></div></li>`).join('');
+
+  // paint the pictures near the screen and let go of the ones far away
+  const thumbs = [...document.querySelectorAll('.open canvas')]; let due = 0;
+  const fill = async cv => { if (cv.state) return; cv.state = 'busy';
+    try { const im = await open(cv.dataset.pic); if (!cv.near) { cv.state = ''; return; } cv.drawn = cv.clientWidth; paint(cv, im, cv.drawn); cv.state = 'on'; }
+    catch { setTimeout(() => { cv.state = ''; later(); }, 4000); } };
+  const look = now => { due = 0; const W = innerWidth, H = innerHeight; let again = false;
+    for (const cv of thumbs) { const r = cv.getBoundingClientRect(), off = Math.max(-r.bottom / H, r.top / H - 1, -r.right / W, r.left / W - 1);
+      cv.near = off < 1 ? (cv.near || 0) + 1 : 0;                     // near twice in a row: not just passing by
+      if (cv.near > 1 || (cv.near && now === true)) { if (cv.state === 'on' && cv.clientWidth > cv.drawn * 1.15) cv.state = ''; fill(cv); }
+      else if (cv.near) again = true;
+      else if (off > 3 && cv.state === 'on') { cv.width = cv.height = 1; cv.state = ''; } }
+    if (again) later(); };
+  const later = () => { due = due || setTimeout(look, 110); };
+  document.addEventListener('scroll', later, { capture: true, passive: true }); addEventListener('resize', later); look(true);
+  addEventListener('contextmenu', e => { if (e.target.closest('.open, .arch, dialog')) e.preventDefault(); });
+  addEventListener('dragstart', e => { if (e.target.closest && e.target.closest('.open, .arch, dialog')) e.preventDefault(); });
+
+  // arrows beside each row
+  document.querySelectorAll('.set .strip').forEach(strip => {
+    const [back, on] = strip.closest('.set').querySelectorAll('.move button');
+    const state = () => { back.disabled = strip.scrollLeft < 8; on.disabled = strip.scrollLeft > strip.scrollWidth - strip.clientWidth - 8; };
+    const go = by => { const w = strip.children[1] ? strip.children[1].offsetLeft - strip.children[0].offsetLeft : strip.clientWidth;
+      strip.scrollBy({ left: by * Math.max(1, Math.floor((strip.clientWidth - 60) / w)) * w, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
+    back.onclick = () => go(-1); on.onclick = () => go(1);
+    strip.addEventListener('scroll', state, { passive: true }); addEventListener('resize', state); state();
+  });
+
+  // which section is on screen
+  const links = [...document.querySelectorAll('nav a')];
+  const seen = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return;
+    links.forEach(a => { const me = a.hash === '#' + e.target.id; me ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+      if (me) { const u = a.closest('ul'); u.scrollTo({ left: a.offsetLeft - u.clientWidth / 2 + a.offsetWidth / 2, behavior: 'auto' }); } }); }), { rootMargin: '-45% 0px -54% 0px' });
+  document.querySelectorAll('main section, footer').forEach(s => seen.observe(s));
+
+  // full-screen viewer
+  const box = el('viewer'), stage = el('stage'), big = el('big');
+  let key, at = 0, scale = 1, fit = 1, from = null, pic = null, soon = 0;
+  const sharpen = () => { clearTimeout(soon); if (pic) paint(big, pic, item().size[0] * scale); };      // repaint at the new size after zooming
+  const item = () => sets[key].items[at];
+  const most = () => Math.max(fit * 5, 1.2);
+  const draw = (s, cx = stage.clientWidth / 2, cy = stage.clientHeight / 2) => {
+    const [w, h] = item().size, old = scale, r = big.getBoundingClientRect(), o = stage.getBoundingClientRect();
+    const px = (o.left + cx - r.left) / (w * old), py = (o.top + cy - r.top) / (h * old);
+    scale = Math.min(most(), Math.max(fit, s));
+    big.style.width = w * scale + 'px'; big.style.height = h * scale + 'px'; clearTimeout(soon); soon = setTimeout(sharpen, 90);
+    stage.scrollLeft = px * w * scale - cx; stage.scrollTop = py * h * scale - cy;
+    el('out').disabled = scale <= fit * 1.01; el('in').disabled = scale >= most() * .99;
+    stage.classList.toggle('can', w * scale > stage.clientWidth + 2 || h * scale > stage.clientHeight + 2);
+  };
+  const start = () => { const [w, h] = item().size, sw = stage.clientWidth, sh = stage.clientHeight, pad = sw > 700 ? 24 : 0;
+    fit = Math.min((sw - pad) / w, (sh - pad) / h); const s = sets[key].read && sw > 700 ? Math.min(sw - 170, 1040) / w : fit;
+    scale = fit; draw(s); stage.scrollTop = 0; stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2; };
+  const show = i => { const s = sets[key], n = s.items.length; at = (i + n) % n; const x = item(), here = () => box.open && item() === x;
+    const put = p => { if (here() && (!pic || wide(p) > wide(pic))) { pic = p; sharpen(); } };
+    pic = null; big.width = big.height = 1; big.setAttribute('aria-label', x.label);
+    el('vtitle').textContent = s.word ? s.title : x.label;
+    el('vlabel').textContent = s.word ? `${s.word} ${at + 1} of ${n}: ${x.label}` : `${at + 1} of ${n}`;
+    el('prev').hidden = el('next').hidden = n < 2;
+    start();
+    const t = document.querySelector(`.open[data-set="${CSS.escape(key)}"][data-i="${at}"] canvas`);
+    if (t && t.state === 'on') put(t); else if (!s.one) open(small(key, x)).then(put, () => {});         // the small one first, then the large one
+    open(x.src).then(p => { put(p); if (here()) [1, -1].forEach(d => warm(s.items[(at + d + n) % n].src)); }, () => {}); };
+  document.addEventListener('click', e => { const b = e.target.closest('.open'); if (!b) return;
+    key = b.dataset.set; from = b; box.classList.toggle('paper', !!sets[key].paper);
+    box.showModal(); document.documentElement.style.overflow = 'hidden'; show(+b.dataset.i); stage.focus({ preventScroll: true }); });
+  box.addEventListener('close', () => { document.documentElement.style.overflow = ''; clearTimeout(soon); pic = null; big.width = big.height = 1;
+    const same = document.querySelector(`.open[data-set="${CSS.escape(key)}"][data-i="${at}"]`) || from; same && same.focus(); });
+  el('close').onclick = () => box.close();
+  el('prev').onclick = () => show(at - 1); el('next').onclick = () => show(at + 1);
+  el('in').onclick = () => draw(scale * 1.4); el('out').onclick = () => draw(scale / 1.4);
+  addEventListener('resize', () => { if (box.open) start(); });
+  box.addEventListener('keydown', e => { const k = e.key;
+    if (k === 'ArrowRight') show(at + 1); else if (k === 'ArrowLeft') show(at - 1);
+    else if (k === '+' || k === '=') draw(scale * 1.4); else if (k === '-') draw(scale / 1.4); else return;
+    e.preventDefault(); });
+  stage.addEventListener('dblclick', e => { const o = stage.getBoundingClientRect(); draw(scale > fit * 1.5 ? fit : fit * 2.6, e.clientX - o.left, e.clientY - o.top); });
+  stage.addEventListener('wheel', e => { if (!e.ctrlKey) return; e.preventDefault(); const o = stage.getBoundingClientRect(); draw(scale * Math.exp(-e.deltaY / 200), e.clientX - o.left, e.clientY - o.top); }, { passive: false });
+  // mouse: drag to move around. touch: pinch to zoom, swipe for the next one
+  let drag = null, touch = null;
+  stage.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button || !stage.classList.contains('can')) return;
+    drag = { x: e.clientX, y: e.clientY, l: stage.scrollLeft, t: stage.scrollTop }; stage.setPointerCapture(e.pointerId); stage.classList.add('drag'); });
+  stage.addEventListener('pointermove', e => { if (drag) { stage.scrollLeft = drag.l - e.clientX + drag.x; stage.scrollTop = drag.t - e.clientY + drag.y; } });
+  ['pointerup', 'pointercancel'].forEach(t => stage.addEventListener(t, () => { drag = null; stage.classList.remove('drag'); }));
+  const gap = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+  stage.addEventListener('touchstart', e => { const t = e.touches; touch = t.length === 2 ? { d: gap(t), s: scale } : t.length === 1 ? { x: t[0].clientX, y: t[0].clientY } : null; }, { passive: true });
+  stage.addEventListener('touchmove', e => { if (e.touches.length !== 2 || !touch || !touch.d) return; e.preventDefault();
+    const o = stage.getBoundingClientRect(), t = e.touches; draw(touch.s * gap(t) / touch.d, (t[0].clientX + t[1].clientX) / 2 - o.left, (t[0].clientY + t[1].clientY) / 2 - o.top); }, { passive: false });
+  stage.addEventListener('touchend', e => { if (!touch || touch.d || scale > fit * 1.02) return; const c = e.changedTouches[0], dx = c.clientX - touch.x, dy = c.clientY - touch.y;
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.5) show(at + (dx < 0 ? 1 : -1)); touch = null; });
+
+  // contact
+  el('copy').onclick = async () => { const b = el('copy'), t = b.textContent;
+    try { await navigator.clipboard.writeText(el('mail').textContent); b.textContent = 'Email address copied'; }
+    catch { getSelection().selectAllChildren(el('mail')); b.textContent = 'Press Ctrl+C to copy'; }
+    setTimeout(() => { b.textContent = 'Copy email address'; }, 2200); };
+  el('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
